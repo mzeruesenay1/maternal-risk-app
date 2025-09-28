@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# Model files
+*.pkl
+
+# Data files
+# *.csv
+# *.tsv
+
+# Node (when you add frontend)
+node_modules/
+build/
+
+# MacOS system files
+.DS_Store
